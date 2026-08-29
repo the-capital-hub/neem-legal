@@ -207,7 +207,7 @@
   gap: 80px;
 
   padding:
-    115px 0 105px;
+    25px 0 25px;
 }
 
 
@@ -248,7 +248,7 @@
 
   color: var(--gold);
 
-  font-size: 10px;
+  font-size: 11px;
 
   font-weight: 800;
 
@@ -326,7 +326,7 @@
   color:
     rgba(247, 243, 234, 0.35);
 
-  font-size: 8px;
+  font-size: 11px;
 
   font-weight: 800;
 
@@ -416,7 +416,7 @@
   color:
     rgba(247, 243, 234, 0.35);
 
-  font-size: 8px;
+  font-size: 11px;
 
   font-weight: 800;
 
@@ -462,7 +462,7 @@
   color:
     rgba(247, 243, 234, 0.28);
 
-  font-size: 8px;
+  font-size: 11px;
 
   font-weight: 800;
 
@@ -498,7 +498,7 @@
 
   color: var(--gold-dark);
 
-  font-size: 9px;
+  font-size: 11px;
 
   font-weight: 800;
 
@@ -514,7 +514,7 @@
 
 .contact-intro {
   padding:
-    105px 0;
+    25px 0;
 
   background: var(--cream);
 }
@@ -641,7 +641,7 @@
   color:
     rgba(18, 60, 46, 0.45);
 
-  font-size: 8px;
+  font-size: 11px;
 
   font-weight: 800;
 
@@ -686,7 +686,7 @@
 
 .contact-form-section {
   padding:
-    0 0 105px;
+    0 0 25px;
 
   background: var(--cream);
 }
@@ -706,7 +706,7 @@
   gap: 70px;
 
   padding:
-    55px;
+    25px;
 
   background:
     var(--cream-dark);
@@ -812,7 +812,7 @@
 
   color: var(--green);
 
-  font-size: 10px;
+  font-size: 11px;
 
   font-weight: 800;
 }
@@ -828,7 +828,7 @@
   color:
     rgba(18, 60, 46, 0.53);
 
-  font-size: 9px;
+  font-size: 11px;
 
   line-height: 1.55;
 }
@@ -876,7 +876,7 @@
 .contact-form-top > small {
   color: var(--gold-dark);
 
-  font-size: 8px;
+  font-size: 11px;
 
   font-weight: 800;
 
@@ -915,7 +915,7 @@
   color:
     rgba(18, 60, 46, 0.62);
 
-  font-size: 8px;
+  font-size: 11px;
 
   font-weight: 800;
 
@@ -1018,7 +1018,7 @@
   color:
     rgba(18, 60, 46, 0.48);
 
-  font-size: 8px;
+  font-size: 11px;
 
   line-height: 1.6;
 }
@@ -1054,7 +1054,7 @@
 
   font-family: inherit;
 
-  font-size: 9px;
+  font-size: 11px;
 
   font-weight: 800;
 
@@ -1107,7 +1107,7 @@
 
 .contact-information {
   padding:
-    100px 0;
+    20px 0;
 
   background:
     var(--cream-dark);
@@ -1240,7 +1240,7 @@
   overflow: hidden;
 
   padding:
-    100px 0 45px;
+    20px 0 25px;
 
   background:
     linear-gradient(
@@ -1334,7 +1334,7 @@
 
   color: var(--gold);
 
-  font-size: 9px;
+  font-size: 11px;
 
   font-weight: 800;
 
@@ -1412,7 +1412,7 @@
 
   color: var(--green);
 
-  font-size: 9px;
+  font-size: 11px;
 
   font-weight: 800;
 
@@ -1469,7 +1469,7 @@
   color:
     rgba(247, 243, 234, 0.25);
 
-  font-size: 8px;
+  font-size: 11px;
 
   font-weight: 800;
 
@@ -1516,7 +1516,7 @@
   .contact-form-wrap {
     gap: 45px;
 
-    padding: 42px;
+    padding: 22px;
   }
 
 
@@ -1543,7 +1543,7 @@
     gap: 35px;
 
     padding:
-      100px 0 85px;
+      20px 0 25px;
   }
 
 
@@ -1607,7 +1607,7 @@
     display: block;
 
     padding:
-      90px 0 72px;
+      20px 0 22px;
   }
 
 
@@ -1658,7 +1658,7 @@
 
   .contact-intro {
     padding:
-      72px 0;
+      22px 0;
   }
 
 
@@ -1695,7 +1695,7 @@
   /* FORM */
 
   .contact-form-section {
-    padding-bottom: 72px;
+    padding-bottom: 22px;
   }
 
 
@@ -1766,7 +1766,7 @@
 
   .contact-information {
     padding:
-      72px 0;
+      22px 0;
   }
 
 
@@ -1801,7 +1801,7 @@
 
   .contact-cta {
     padding:
-      72px 0 38px;
+      22px 0 18px;
   }
 
 

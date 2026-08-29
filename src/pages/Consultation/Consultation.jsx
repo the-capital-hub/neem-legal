@@ -277,8 +277,8 @@ export default function Consultation() {
 
             <h2>
               Discuss your
-              <br />
-              <em>legal matter.</em>
+              
+              <em> legal matter.</em>
             </h2>
 
             <p>

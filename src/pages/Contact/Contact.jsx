@@ -427,8 +427,8 @@ export default function Contact() {
 
           <h2>
             Need to discuss
-            <br />
-            <em>a legal matter?</em>
+            
+            <em> a legal matter?</em>
           </h2>
 
           <p>

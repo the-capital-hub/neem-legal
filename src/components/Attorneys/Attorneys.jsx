@@ -121,8 +121,10 @@ export default function Attorneys() {
           <div className="attorney-feature-image">
 
             <img
-              src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1400&q=88"
-              alt="Professional legal office"
+              src="https://manoharanlaw.com/wp-content/uploads/2021/04/Lawyer-1.jpg"
+              alt="Professional legal office" 
+    
+  
             />
 
             <div className="attorney-image-overlay" />

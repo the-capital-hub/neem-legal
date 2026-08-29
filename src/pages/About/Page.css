@@ -71,8 +71,8 @@
 
   color: var(--gold-dark);
 
-  font-size: 9px;
-  font-weight: 800;
+  font-size: 12px;
+  font-weight: 400;
 
   letter-spacing: 0.18em;
 
@@ -269,9 +269,9 @@
   color:
     rgba(247, 243, 234, 0.32);
 
-  font-size: 8px;
+  font-size: 11px;
 
-  font-weight: 800;
+  font-weight: 500;
 
   letter-spacing: 0.17em;
 }
@@ -482,9 +482,9 @@
   color:
     rgba(255, 251, 242, 0.70);
 
-  font-size: 8px;
+  font-size: 11px;
 
-  font-weight: 800;
+  font-weight: 500;
 
   letter-spacing: 0.18em;
 }
@@ -507,9 +507,9 @@
   color:
     rgba(255, 251, 242, 0.72);
 
-  font-size: 8px;
+  font-size: 11px;
 
-  font-weight: 800;
+  font-weight: 500;
 
   letter-spacing: 0.16em;
 }
@@ -550,9 +550,9 @@
   color:
     rgba(18, 60, 46, 0.48);
 
-  font-size: 8px;
+  font-size: 11px;
 
-  font-weight: 800;
+  font-weight: 500;
 
   letter-spacing: 0.14em;
 
@@ -639,9 +639,9 @@
 
   color: var(--gold-dark);
 
-  font-size: 8px;
+  font-size: 11px;
 
-  font-weight: 800;
+  font-weight: 500;
 
   letter-spacing: 0.15em;
 
@@ -804,7 +804,7 @@
   color:
     rgba(247, 243, 234, 0.43);
 
-  font-size: 10px;
+  font-size: 11px;
 
   line-height: 1.75;
 }
@@ -914,7 +914,7 @@
 
   color: var(--green);
 
-  font-size: 8px;
+  font-size: 11px;
 
   font-weight: 800;
 
@@ -1005,7 +1005,7 @@
 
   color: var(--muted);
 
-  font-size: 10px;
+  font-size: 11px;
 
   line-height: 1.75;
 }
@@ -1076,7 +1076,7 @@
   color:
     rgba(247, 243, 234, 0.44);
 
-  font-size: 10px;
+  font-size: 11px;
 
   line-height: 1.85;
 }
@@ -1102,9 +1102,9 @@
 
   color: var(--green);
 
-  font-size: 8px;
+  font-size: 11px;
 
-  font-weight: 800;
+  font-weight: 400;
 
   letter-spacing: 0.13em;
 
@@ -1159,9 +1159,9 @@
   color:
     rgba(247, 243, 234, 0.24);
 
-  font-size: 8px;
+  font-size: 11px;
 
-  font-weight: 800;
+  font-weight: 400;
 
   letter-spacing: 0.14em;
 }
