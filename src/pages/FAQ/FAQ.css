@@ -1152,6 +1152,9 @@
 
     font-size: 6.5px;
   }
+  .faq-item button span{
+  padding-left: 15px;
+}
 }
 
 
@@ -1170,6 +1173,9 @@
   .faq-hero h1 {
     font-size: 41px;
   }
+  .faq-item button span{
+  padding-left: 15px;
+}
 
 
   .faq-question strong {
@@ -1203,10 +1209,13 @@
 
     transition-duration: 0.01ms !important;
   }
+  .faq-item button span{
+  padding-left: 15px;
+}
 }
 
 .faq-item.active {
-  padding-left: 20px;
+  padding-left: 0px;
   background:
     rgba(255, 255, 255, 0.42);
 }
